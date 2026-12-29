@@ -1,7 +1,7 @@
 {
   "name": "amazon",
   "version": "1.0.0",
-  "description": "",
+  "description": "��#\u0000 \u0000a\u0000m\u0000a\u0000z\u0000o\u0000n\u0000\r\u0000 \u0000",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -12,5 +12,13 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.3.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MosheDahan/amazon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MosheDahan/amazon/issues"
+  },
+  "homepage": "https://github.com/MosheDahan/amazon#readme"
 }
